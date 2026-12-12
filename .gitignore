@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+index/
+.gradio/
+assets/
+.DS_Store
+*.mov
+demo.mp4
